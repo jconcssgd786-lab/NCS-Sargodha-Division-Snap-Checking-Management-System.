@@ -510,8 +510,8 @@ def main():
         st.title("NCS SARGODHA")
         st.caption("Division Management Portal")
 
-        st.write("User:", user["username"])
-        st.write("Role:", user["role"])
+        st.write("User:", user["divisionadmin"])
+        st.write("Role:", user["NCS@Sgd2026#Admin"])
 
         menu = st.radio(
             "MAIN MENU",
