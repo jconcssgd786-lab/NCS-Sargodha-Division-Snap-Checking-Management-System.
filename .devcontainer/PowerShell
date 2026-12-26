@@ -1,0 +1,3 @@
+$env:NCS_ADMIN_USER="divisionadmin"
+$env:NCS_ADMIN_PASSWORD="NCS@Sgd2026#Admin"
+streamlit run app.py
